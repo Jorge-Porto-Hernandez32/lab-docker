@@ -1,0 +1,7 @@
+﻿IMAGE                               ID             DISK USAGE   CONTENT SIZE   EXTRA
+biocontainers/blast:v2.2.31_cv2     238717ec6983       2.99GB          831MB   U    
+docker/getting-started:latest       d79336f4812b       73.9MB         21.4MB        
+hello-world:latest                  8c1bdbe92e92       25.9kB         9.49kB   U    
+jorgeportphernandez/lab-docker:v1   7842f98b03c7       1.22GB          358MB        
+python:3.11-slim                    460ebf263e48        190MB         47.9MB   U    
+ubuntu:latest                       a8417def3fc3        163MB         45.9MB   U    
